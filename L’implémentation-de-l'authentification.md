@@ -16,7 +16,13 @@ Le modèle a très peu à voir avec la sécurité : il génère un formulaire HT
 
 3. Une classe d'authentificateur Guard
 
-Dans le fichier src/Security/LoginFormAuthenticator.php
+Dans le fichier src/Security/LoginFormAuthenticator.php, il traite le formulaire complété.
+
+4. Le fichier de configuration
+
+Dans le fichier config/packages/security.yaml, on active l'authentificateur Guard et configurer la route de déconnexion.
+
+
 
 
 
