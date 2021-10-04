@@ -23,8 +23,11 @@ Dans le fichier src/Security/LoginFormAuthenticator.php, il traite le formulaire
 Dans le fichier config/packages/security.yaml, on active l'authentificateur Guard et configurer la route de déconnexion.
 
 
+## La vérification de connections de l'utilisateur
 
+Une fois que le GardAUthenticateur à été exécuté, on peut ajouter des paramètres de vérification supplémentaire en créant manuellement le fichier Userchecker.php path : src\Security\UserChecker.php .
 
+Dans le code TODO-List on vérifiera que l'utilisateur à bien vérifier l'email de son compte et on interdira a un utilisateur qui utilisera l'adresse email anonyme@gmail.com de se connecter.
 
 
 
